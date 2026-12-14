@@ -1,33 +1,42 @@
 {
-  "scraped_at": "2026-12-07T10:58:26.229305",
+  "scraped_at": "2026-12-14T16:51:12.287632",
   "mode": "qa_expanded",
   "ads": [
     {
       "business_name": "Midas",
       "ad_title": "Midas",
-      "ad_description": "Keep your engine happy with $20 off a full synthetic oil change at Midas.",
-      "discount_value": "$20 off",
-      "ad_link": "https://adstransparency.google.com/advertiser/AR04579314025283715073/creative/CR13013288742629146625?region=anywhere",
+      "ad_description": "Midas\u00ae locally owned & trusted. Best prices and quality service. Find a store near you.",
+      "discount_value": "",
+      "ad_link": "https://adstransparency.google.com/advertiser/AR04579314025283715073/creative/CR14308480283001749505?region=anywhere",
       "displayed_link": "midas.com",
-      "date_scraped": "2026-12-07"
+      "date_scraped": "2026-12-14"
     },
     {
       "business_name": "Midas",
       "ad_title": "Midas",
-      "ad_description": "Brake with confidence. Get $100 off 2-axle brake service at Midas today.",
-      "discount_value": "$100 off",
-      "ad_link": "https://adstransparency.google.com/advertiser/AR04579314025283715073/creative/CR07281713057154203649?region=anywhere",
+      "ad_description": "Save big on the largest selection of top tire brands for cars, suvs & trucks. Call now.",
+      "discount_value": "",
+      "ad_link": "https://adstransparency.google.com/advertiser/AR04579314025283715073/creative/CR00166051553151549441?region=anywhere",
       "displayed_link": "midas.com",
-      "date_scraped": "2026-12-07"
+      "date_scraped": "2026-12-14"
     },
     {
       "business_name": "Midas",
       "ad_title": "Midas",
-      "ad_description": "Treat your car right: $29.99 oil change at Midas.",
-      "discount_value": "$29.99",
-      "ad_link": "https://adstransparency.google.com/advertiser/AR04579314025283715073/creative/CR18359808927706644481?region=anywhere",
+      "ad_description": "Save on repairs for your car, suv, or truck. Request an appointment online.",
+      "discount_value": "",
+      "ad_link": "https://adstransparency.google.com/advertiser/AR04579314025283715073/creative/CR02484802279119519745?region=anywhere",
       "displayed_link": "midas.com",
-      "date_scraped": "2026-12-07"
+      "date_scraped": "2026-12-14"
+    },
+    {
+      "business_name": "Lube Town",
+      "ad_title": "Lube Town + Tires",
+      "ad_description": "Canadian Owned. Buy Canadian.",
+      "discount_value": "",
+      "ad_link": "https://adstransparency.google.com/advertiser/AR07923297702782173185/creative/CR08940196424893595649?region=anywhere",
+      "displayed_link": "lubetown.com",
+      "date_scraped": "2026-12-14"
     },
     {
       "business_name": "Lube Town",
@@ -36,129 +45,149 @@
       "discount_value": "",
       "ad_link": "https://adstransparency.google.com/advertiser/AR07923297702782173185/creative/CR00296291342571536385?region=anywhere",
       "displayed_link": "lubetown.com",
-      "date_scraped": "2026-12-07"
+      "date_scraped": "2026-12-14"
     },
     {
       "business_name": "Lube Town",
       "ad_title": "Lube Town + Tires",
       "ad_description": "Canadian Owned. Canadian Made Oil Since 2008. Express Oil Change.",
       "discount_value": "",
-      "ad_link": "https://adstransparency.google.com/advertiser/AR07923297702782173185/creative/CR17263696998473662465?region=anywhere",
+      "ad_link": "https://adstransparency.google.com/advertiser/AR07923297702782173185/creative/CR08557923771246182401?region=anywhere",
       "displayed_link": "<dynamically generated based on landing page content>",
-      "date_scraped": "2026-12-07"
-    },
-    {
-      "business_name": "Lube Town",
-      "ad_title": "Lube Town + Tires",
-      "ad_description": "Buy Canadian. Canadian Owned.",
-      "discount_value": "",
-      "ad_link": "https://adstransparency.google.com/advertiser/AR07923297702782173185/creative/CR13500328542117822465?region=anywhere",
-      "displayed_link": "lubetown.com",
-      "date_scraped": "2026-12-07"
+      "date_scraped": "2026-12-14"
     },
     {
       "business_name": "Great Canadian Oil Change",
       "ad_title": "Great Canadian Oil Change",
       "ad_description": "With over 115 locations and growing, we are the best choice for drive-thru oil changes.",
       "discount_value": "",
-      "ad_link": "https://adstransparency.google.com/advertiser/AR06652422686691557377/creative/CR06018541039139160065?region=anywhere",
+      "ad_link": "https://adstransparency.google.com/advertiser/AR06652422686691557377/creative/CR04295311340060278785?region=anywhere",
       "displayed_link": "gcoc.ca",
-      "date_scraped": "2026-12-07"
+      "date_scraped": "2026-12-14"
+    },
+    {
+      "business_name": "Great Canadian Oil Change",
+      "ad_title": "Great Canadian Oil Change",
+      "ad_description": "Hurry and save up to $15 on your next oil change. Get your coupon today!",
+      "discount_value": "$15",
+      "ad_link": "https://adstransparency.google.com/advertiser/AR06652422686691557377/creative/CR01890498403012444161?region=anywhere",
+      "displayed_link": "gcoc.ca",
+      "date_scraped": "2026-12-14"
     },
     {
       "business_name": "Great Canadian Oil Change",
       "ad_title": "Great Canadian Oil Change",
       "ad_description": "Every GCOC oil change comes with the superior protection of Valvoline\u2019s trusted products.",
       "discount_value": "",
-      "ad_link": "https://adstransparency.google.com/advertiser/AR06652422686691557377/creative/CR17645260827898413057?region=anywhere",
+      "ad_link": "https://adstransparency.google.com/advertiser/AR06652422686691557377/creative/CR01608419674159054849?region=anywhere",
       "displayed_link": "gcoc.ca",
-      "date_scraped": "2026-12-07"
+      "date_scraped": "2026-12-14"
     },
     {
-      "business_name": "Great Canadian Oil Change",
-      "ad_title": "Great Canadian Oil Change",
-      "ad_description": "Proud to be ranked #1 in Customer Satisfaction. Save up-to $20. Get you coupon today.",
-      "discount_value": "$20",
-      "ad_link": "https://adstransparency.google.com/advertiser/AR06652422686691557377/creative/CR04903287849417179137?region=anywhere",
-      "displayed_link": "gcoc.ca",
-      "date_scraped": "2026-12-07"
+      "business_name": "Quick Lane",
+      "ad_title": "San Tan Ford",
+      "ad_description": "Windshield repairs and replacement. Same day service. Mobile windshield services.",
+      "discount_value": "",
+      "ad_link": "https://adstransparency.google.com/advertiser/AR01146826087020363777/creative/CR18426293432310824961?region=anywhere",
+      "displayed_link": "quicklane.com",
+      "date_scraped": "2026-12-14"
+    },
+    {
+      "business_name": "Quick Lane",
+      "ad_title": "San Tan Ford",
+      "ad_description": "No-hassle Ford service experience. Get back on the road fast!",
+      "discount_value": "",
+      "ad_link": "https://adstransparency.google.com/advertiser/AR01146826087020363777/creative/CR01258993865239560193?region=anywhere",
+      "displayed_link": "quicklane.com",
+      "date_scraped": "2026-12-14"
+    },
+    {
+      "business_name": "Quick Lane",
+      "ad_title": "San Tan Ford",
+      "ad_description": "We repair glass on doors, roofs, tinting, mirrors, moldings, & lamps on any make or model.",
+      "discount_value": "",
+      "ad_link": "https://adstransparency.google.com/advertiser/AR01146826087020363777/creative/CR00881779257137692673?region=anywhere",
+      "displayed_link": "quicklane.com",
+      "date_scraped": "2026-12-14"
     },
     {
       "business_name": "Valvoline",
       "ad_title": "Great Canadian Oil Change",
       "ad_description": "Every GCOC oil change comes with the superior protection of Valvoline\u2019s trusted products.",
       "discount_value": "",
-      "ad_link": "https://adstransparency.google.com/advertiser/AR06652422686691557377/creative/CR17645260827898413057?region=anywhere",
+      "ad_link": "https://adstransparency.google.com/advertiser/AR06652422686691557377/creative/CR01608419674159054849?region=anywhere",
       "displayed_link": "gcoc.ca",
-      "date_scraped": "2026-12-07"
-    },
-    {
-      "business_name": "Econo Lube",
-      "ad_title": "EconoLube",
-      "ad_description": "Offer ends Dec. 11. Buy four tires and get up to $110 in rebates plus a $75 gift card.",
-      "discount_value": "$110",
-      "ad_link": "https://adstransparency.google.com/advertiser/AR03728714169130680321/creative/CR14318865479563739137?region=anywhere",
-      "displayed_link": "econolube.ca",
-      "date_scraped": "2026-12-07"
+      "date_scraped": "2026-12-14"
     },
     {
       "business_name": "Econo Lube",
       "ad_title": "EconoLube",
       "ad_description": "Specializing In Tire Servicing, Oil, & Fluid Changes. We Are Here For You. Call Us Today.",
       "discount_value": "",
-      "ad_link": "https://adstransparency.google.com/advertiser/AR03728714169130680321/creative/CR17437771902721458177?region=anywhere",
+      "ad_link": "https://adstransparency.google.com/advertiser/AR03728714169130680321/creative/CR15317188562609242113?region=anywhere",
       "displayed_link": "econolube.ca",
-      "date_scraped": "2026-12-07"
+      "date_scraped": "2026-12-14"
     },
     {
       "business_name": "Econo Lube",
       "ad_title": "EconoLube",
-      "ad_description": "Buy 4 tires and get up to $110 in manufacturer rebates plus a $75 EconoLube gift card.",
-      "discount_value": "$110",
-      "ad_link": "https://adstransparency.google.com/advertiser/AR03728714169130680321/creative/CR01593031038265720833?region=anywhere",
+      "ad_description": "Your One-Stop Shop in Spruce Grove for Oil Changes, Tire Services, & Vehicle Repairs",
+      "discount_value": "",
+      "ad_link": "https://adstransparency.google.com/advertiser/AR03728714169130680321/creative/CR06904172727322542081?region=anywhere",
       "displayed_link": "econolube.ca",
-      "date_scraped": "2026-12-07"
+      "date_scraped": "2026-12-14"
+    },
+    {
+      "business_name": "Econo Lube",
+      "ad_title": "EconoLube",
+      "ad_description": "From oil changes and tires to comprehensive mechanical repairs, we do it all!",
+      "discount_value": "",
+      "ad_link": "https://adstransparency.google.com/advertiser/AR03728714169130680321/creative/CR16107216752684826625?region=anywhere",
+      "displayed_link": "econolube.ca",
+      "date_scraped": "2026-12-14"
+    },
+    {
+      "business_name": "Lube FX Plus",
+      "ad_title": "LubeFx Plus",
+      "ad_description": "Check out our LubeFX + coupons basic oil special for $44.99 - click here for more details.",
+      "discount_value": "$44.99",
+      "ad_link": "https://adstransparency.google.com/advertiser/AR07682908778362044417/creative/CR10543783195692761089?region=anywhere",
+      "displayed_link": "lubefx.com",
+      "date_scraped": "2026-12-14"
     },
     {
       "business_name": "Mr. Lube + Tires",
       "ad_title": "Mr. Lube + Tires",
       "ad_description": "Simply Swing by Your Neighbourhood Mr. Lube + Tires, We\u2019ll Take Care of Your Vehicle.",
       "discount_value": "",
-      "ad_link": "https://adstransparency.google.com/advertiser/AR00685141515294474241/creative/CR12575449030466732033?region=anywhere",
+      "ad_link": "https://adstransparency.google.com/advertiser/AR00685141515294474241/creative/CR13815192371249283073?region=anywhere",
       "displayed_link": "mrlube.com",
-      "date_scraped": "2026-12-07"
-    },
-    {
-      "business_name": "Mr. Lube + Tires",
-      "ad_title": "M. Lube + Pneus",
-      "ad_description": "Rendez-vous au M. Lube + Pneus le plus proche pour un changement de vos pneus aujourd'hui.",
-      "discount_value": "",
-      "ad_link": "https://adstransparency.google.com/advertiser/AR00685141515294474241/creative/CR14368574950011305985?region=anywhere",
-      "displayed_link": "mrlube.com",
-      "date_scraped": "2026-12-07"
+      "date_scraped": "2026-12-14"
     }
   ],
-  "count": 15,
+  "count": 18,
   "by_competitor": {
     "Midas": 3,
     "Lube Town": 3,
     "Great Canadian Oil Change": 3,
+    "Quick Lane": 3,
     "Valvoline": 1,
     "Econo Lube": 3,
-    "Mr. Lube + Tires": 2
+    "Lube FX Plus": 1,
+    "Mr. Lube + Tires": 1
   },
   "validation": {
     "competitor_count": 9,
-    "competitors_with_ads": 6,
-    "competitors_no_ads": 3,
-    "total_ads_extracted": 15,
+    "competitors_with_ads": 8,
+    "competitors_no_ads": 1,
+    "total_ads_extracted": 18,
     "url_log": [
       {
         "competitor": "Midas",
         "url": "https://adstransparency.google.com/advertiser/AR04579314025283715073",
         "status": "ok",
         "ads_found": 3,
-        "creatives_found": 32
+        "creatives_found": 38
       },
       {
         "competitor": "Lube Town",
@@ -179,21 +208,21 @@
         "url": "https://adstransparency.google.com/advertiser/AR06652422686691557377",
         "status": "ok",
         "ads_found": 3,
-        "creatives_found": 27
+        "creatives_found": 26
       },
       {
         "competitor": "Quick Lane",
         "url": "https://adstransparency.google.com/advertiser/AR01146826087020363777",
-        "status": "no_ads",
-        "ads_found": 0,
-        "creatives_found": 29
+        "status": "ok",
+        "ads_found": 3,
+        "creatives_found": 19
       },
       {
         "competitor": "Valvoline",
         "url": "https://adstransparency.google.com/advertiser/AR06652422686691557377",
         "status": "ok",
         "ads_found": 1,
-        "creatives_found": 27
+        "creatives_found": 26
       },
       {
         "competitor": "Econo Lube",
@@ -205,16 +234,16 @@
       {
         "competitor": "Lube FX Plus",
         "url": "https://adstransparency.google.com/advertiser/AR07682908778362044417",
-        "status": "no_ads",
-        "ads_found": 0,
+        "status": "ok",
+        "ads_found": 1,
         "creatives_found": 20
       },
       {
         "competitor": "Mr. Lube + Tires",
         "url": "https://adstransparency.google.com/advertiser/AR00685141515294474241",
         "status": "ok",
-        "ads_found": 2,
-        "creatives_found": 28
+        "ads_found": 1,
+        "creatives_found": 29
       }
     ]
   }
